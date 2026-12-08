@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
   <title id="title">Evan Hendra, offensive security</title>
-  <desc id="desc">32 accepted bug bounty findings, 11 of them CVEs in Keycloak. A proof-of-concept run shows VULNERABLE on the affected version and FIXED on the patched one.</desc>
+  <desc id="desc">40 accepted bug bounty findings, 11 of them CVEs in Keycloak. A proof-of-concept run shows VULNERABLE on the affected version and FIXED on the patched one.</desc>
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#21262d"/></pattern>
     <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="0"/><stop offset="0.75" stop-color="#0d1117" stop-opacity="1"/></linearGradient>
@@ -23,7 +23,7 @@
   <text x="94" y="102" class="mono" font-size="16" letter-spacing="3.5" fill="#8b949e">OFFENSIVE SECURITY</text>
   <text x="68" y="184" class="sans" font-size="76" font-weight="700" letter-spacing="-2" fill="#e6edf3">Evan Hendra</text>
 
-  <text x="72" y="268" class="mono" font-size="44" font-weight="700" fill="#e6edf3">32</text>
+  <text x="72" y="268" class="mono" font-size="44" font-weight="700" fill="#e6edf3">40</text>
   <text x="72" y="296" class="mono" font-size="15" fill="#8b949e">accepted findings</text>
   <line x1="262" y1="232" x2="262" y2="300" stroke="#30363d"/>
   <text x="292" y="268" class="mono" font-size="44" font-weight="700" fill="#e6edf3">11</text>

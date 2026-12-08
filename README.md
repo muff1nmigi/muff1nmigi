@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Evan Hendra, offensive security. 32 accepted bug bounty findings, 11 of them CVEs in Keycloak." src="assets/banner-light.svg" width="100%">
+  <img alt="Evan Hendra, offensive security. 40 accepted bug bounty findings, 11 of them CVEs in Keycloak." src="assets/banner-light.svg" width="100%">
 </picture>
 
 # muff1nmigi
 
-Offensive security. 32 accepted bug bounty findings, 11 of them CVEs in Keycloak.
+Offensive security. 40 accepted bug bounty findings, 11 of them CVEs in Keycloak.
 
 ## Keycloak CVEs
 
@@ -27,17 +27,20 @@ Reported to the Keycloak project and assigned by Red Hat, the CNA. Nine of them 
 
 ## Bug bounty
 
-32 accepted findings (9 High, 19 Medium, 4 Low) across public programs, including Keycloak, KOMOJU and Moneybox, and private programs for banks and fintechs in Indonesia and Europe.
+40 accepted findings (2 Critical, 10 High, 22 Medium, 6 Low) across public programs, including Keycloak, and private programs for banks in Indonesia and companies in Europe and the Middle East (IAM, FMCG, real estate, lottery).
 
-| Class | High | Medium | Low | Total |
-|---|--:|--:|--:|--:|
-| Broken access control / IDOR | 4 | 11 | | 15 |
-| Authentication / authorization bypass | 1 | 2 | 2 | 5 |
-| Misconfiguration and exposure | 1 | 3 | | 4 |
-| Hard-coded or default credentials and keys | 1 | 2 | | 3 |
-| Denial of service | 2 | | | 2 |
-| Business logic | | 1 | 1 | 2 |
-| SSRF | | | 1 | 1 |
+| Class | Critical | High | Medium | Low | Total |
+|---|--:|--:|--:|--:|--:|
+| Broken access control / IDOR | 1 | 4 | 11 | | 16 |
+| Authentication / authorization bypass | | 1 | 2 | 2 | 5 |
+| Misconfiguration and exposure | | 1 | 3 | | 4 |
+| Hard-coded or default credentials and keys | | 1 | 2 | 1 | 4 |
+| Denial of service | | 2 | | 1 | 3 |
+| Business logic | | | 2 | 1 | 3 |
+| Injection (RCE, SQL injection) | 1 | 1 | | | 2 |
+| Open redirect | | | 2 | | 2 |
+| SSRF | | | | 1 | 1 |
+| **Total** | **2** | **10** | **22** | **6** | **40** |
 
 ## Labs
 
